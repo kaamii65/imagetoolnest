@@ -32,5 +32,7 @@ React and TypeScript front end, Web Workers and WebAssembly image codecs (MozJPE
 - Website: https://imagetoolnest.com
 - Pinterest: https://www.pinterest.com/imagetoolnest/
 - Indie Hackers: https://www.indiehackers.com/product/imagetoolnest
+- GitHub Pages: https://kaamii65.github.io/imagetoolnest/
+- Google Sites: https://sites.google.com/view/imagetoolnest
 
 Built by [Kamran Khan](https://imagetoolnest.com/about/).
